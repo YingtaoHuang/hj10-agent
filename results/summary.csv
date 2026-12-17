@@ -1,0 +1,4 @@
+run_id,config,model,task_id,resolved,regressions,iterations,prompt_tokens,completion_tokens,api_calls,wall_seconds,cost_usd,compute_source
+# 列定义见手册 §3.7。每跑一次正式实验立刻追加一行，不要事后补录。
+# config 示例: full / no-map / no-retrieval / no-planning / no-recovery / bare
+# compute_source: api 或 local（API 花费与本地算力分开记账）

@@ -1,0 +1,57 @@
+[
+  {
+    "instance_id": "psf__requests-1142",
+    "repo": "psf/requests",
+    "base_commit": "22623bd8c265b78b161542663ee980738441c307",
+    "expected_files": [
+      "requests/models.py"
+    ],
+    "problem_words": 58,
+    "gold_hunks": 1,
+    "issue_file": "psf__requests-1142.txt"
+  },
+  {
+    "instance_id": "psf__requests-1724",
+    "repo": "psf/requests",
+    "base_commit": "1ba83c47ce7b177efe90d5f51f7760680f72eda0",
+    "expected_files": [
+      "requests/sessions.py"
+    ],
+    "problem_words": 648,
+    "gold_hunks": 2,
+    "issue_file": "psf__requests-1724.txt"
+  },
+  {
+    "instance_id": "psf__requests-1766",
+    "repo": "psf/requests",
+    "base_commit": "847735553aeda6e6633f2b32e14ba14ba86887a4",
+    "expected_files": [
+      "requests/auth.py"
+    ],
+    "problem_words": 122,
+    "gold_hunks": 2,
+    "issue_file": "psf__requests-1766.txt"
+  },
+  {
+    "instance_id": "psf__requests-1921",
+    "repo": "psf/requests",
+    "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d",
+    "expected_files": [
+      "requests/sessions.py"
+    ],
+    "problem_words": 89,
+    "gold_hunks": 1,
+    "issue_file": "psf__requests-1921.txt"
+  },
+  {
+    "instance_id": "psf__requests-2317",
+    "repo": "psf/requests",
+    "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+    "expected_files": [
+      "requests/sessions.py"
+    ],
+    "problem_words": 131,
+    "gold_hunks": 2,
+    "issue_file": "psf__requests-2317.txt"
+  }
+]

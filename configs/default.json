@@ -1,0 +1,23 @@
+{
+  "model": "qwen3:8b",
+  "host": "http://127.0.0.1:11434",
+  "layers": {
+    "map": true,
+    "retrieval": true,
+    "planning": true,
+    "patch": true,
+    "recovery": true
+  },
+  "budgets": {
+    "max_steps": 8,
+    "max_tokens_per_task": 100000,
+    "recovery_rounds": 3
+  },
+  "decoding": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "num_ctx": 16384,
+    "seed": 42
+  },
+  "notes": "消融实验通过把 layers 中某一项改为 false 实现；解码参数全队固定，不得随实验修改。"
+}

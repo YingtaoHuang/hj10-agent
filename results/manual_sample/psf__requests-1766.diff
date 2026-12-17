@@ -1,0 +1,15 @@
+diff --git a/requests/auth.py b/requests/auth.py
+index a3de123d..1b7738af 100644
+--- a/requests/auth.py
++++ b/requests/auth.py
+@@ -82,6 +82,10 @@ class HTTPDigestAuth(AuthBase):
+             def md5_utf8(x):
+                 if isinstance(x, str):
+                     x = x.encode('utf-8')
++        elif _algorithm == 'SHA-256':
++            def sha256_utf8(x):
++                if isinstance(x, str):
++                    x = x.encode('utf-8')
+                 return hashlib.md5(x).hexdigest()
+             hash_utf8 = md5_utf8
+         elif _algorithm == 'SHA':

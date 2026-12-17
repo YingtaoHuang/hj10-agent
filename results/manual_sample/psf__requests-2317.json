@@ -1,0 +1,43 @@
+{
+  "run_id": "20261217-170750-7c779a",
+  "status": "empty_patch",
+  "error": null,
+  "task": "/Users/huangzirui/Desktop/hj10-agent/tasks/manual_sample/psf__requests-2317.txt",
+  "cwd": "/Users/huangzirui/Desktop/hj10-agent/tasks/manual_sample/worktrees/psf__requests-2317",
+  "model": "qwen3:8b",
+  "layers": {
+    "map": true,
+    "retrieval": true,
+    "planning": true,
+    "patch": true,
+    "recovery": true
+  },
+  "started_at": "2026-12-17T09:07:50.688305+00:00",
+  "finished_at": "2026-12-17T09:08:07.412890+00:00",
+  "wall_seconds": 16.723958167,
+  "patch_path": "/Users/huangzirui/Desktop/hj10-agent/results/manual_sample/psf__requests-2317.diff",
+  "log_path": "/Users/huangzirui/Desktop/hj10-agent/results/manual_sample/psf__requests-2317.log",
+  "session_path": "/Users/huangzirui/Desktop/hj10-agent/tasks/manual_sample/worktrees/psf__requests-2317/.mini-coding-agent/sessions/20261217-170750-7c779a.json",
+  "final_response": "Stopped after reaching the step limit without a final answer.",
+  "metrics": {
+    "prompt_tokens": 4143,
+    "completion_tokens": 26,
+    "total_tokens": 4169,
+    "api_calls": 1,
+    "failed_api_calls": 0,
+    "model_wall_seconds": 16.142063458000003,
+    "cost_usd": 0.0,
+    "calls": [
+      {
+        "step": 1,
+        "layer": "edit",
+        "prompt_tokens": 4143,
+        "completion_tokens": 26,
+        "api_calls": 1,
+        "wall_seconds": 16.142063458000003,
+        "token_source": "model",
+        "error": null
+      }
+    ]
+  }
+}
